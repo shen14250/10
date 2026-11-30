@@ -1,0 +1,40 @@
+{
+  "_note": "字段字典与骨架模板（示例，不冒充正式案例结果）。result.json 按此结构产出。",
+  "paper_card": {
+    "research_question": "<研究问题与假设>",
+    "data": "<数据/样本/材料：规模、来源、条件>",
+    "methods": "<方法：关键参数与前提条件>",
+    "main_findings": "<主要发现：数值、方向、显著性按原文保留>",
+    "limitations": "<作者自述局限 + 可观察边界>",
+    "scope": "<结论成立的前提/适用范围>"
+  },
+  "sections": [
+    {
+      "section": "<原文章节名>",
+      "level": 1,
+      "number": "1",
+      "purpose": "<本章目的>",
+      "method_point": "<方法要点（可选）>",
+      "result": "<结果要点（可选）>",
+      "conclusion": "<本章结论>",
+      "role": "<在全文论证中的作用 / 与前后章承接关系>",
+      "anchor": "p.2 §2"
+    }
+  ],
+  "knowledge_points": [
+    {
+      "id": "KP001",
+      "claim": "<单条可检索知识点>",
+      "type": "concept|variable|method|finding|limitation",
+      "term": "<首选术语>",
+      "abbrev": {"<缩写>": "<全称>"},
+      "evidence": "<原文片段>",
+      "anchor": "p.3 第2段 / Fig.1 / Eq.4",
+      "derived": false,
+      "derivation_note": "<若 derived=true，写推理依据>"
+    }
+  ],
+  "sources": [{"path": "<实际材料路径>", "how": "pymupdf / pdftotext / OCR"}],
+  "uncertainty": [{"item": "<缺失/读不出项>", "why": "<原因>"}],
+  "change_log": [{"time": "<ISO>", "what": "<改动>", "why": "<原因>"}]
+}
