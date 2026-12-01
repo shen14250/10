@@ -1,0 +1,44 @@
+{
+  "_note": "完整结果骨架，不是正式案例答案；占位符须替换为本次实际笔记。",
+  "case_id": "<from /input/case.json>",
+  "status": "success | partial | failed",
+  "status_reason": "<完成范围与状态原因>",
+  "output_contract": {},
+  "paper_card": {
+    "research_question": "<研究问题与假设；未报告则明确写未报告>",
+    "data": "<数据、样本或材料的规模、来源与条件>",
+    "methods": "<方法、关键参数与前提条件>",
+    "main_findings": "<主要发现，数值、方向与显著性按原文保留>",
+    "limitations": "<作者自述局限与可观察边界>",
+    "scope": "<结论成立的前提与适用范围>"
+  },
+  "sections": [
+    {
+      "section": "<原文章节名>",
+      "level": 1,
+      "number": "<原章节编号或 null>",
+      "purpose": "<本章目的>",
+      "method_point": "<方法要点或 null>",
+      "result": "<结果要点或 null>",
+      "conclusion": "<本章结论>",
+      "role": "<在全文论证中的作用及前后承接>",
+      "anchor": "<章节、段落、页码或图表定位>"
+    }
+  ],
+  "knowledge_points": [
+    {
+      "id": "KP001",
+      "claim": "<单条可检索知识点>",
+      "type": "concept | variable | method | finding | limitation",
+      "term": "<首选术语>",
+      "abbrev": {},
+      "evidence": "<逐字原文短引>",
+      "anchor": "<具体原文位置>",
+      "derived": false,
+      "derivation_note": "<derived=true 时写推理依据，否则留空字符串>"
+    }
+  ],
+  "sources": [{"path": "<实际材料路径>", "how": "<读取方式>"}],
+  "uncertainty": [{"item": "<缺失或读不出项>", "why": "<原因>", "action": "<处置>"}],
+  "change_log": [{"time": "<ISO 时间>", "what": "<改动>", "why": "<原因>"}]
+}
